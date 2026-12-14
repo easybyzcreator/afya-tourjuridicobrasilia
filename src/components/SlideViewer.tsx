@@ -163,8 +163,26 @@ function renderSlideContent(
           <div className="absolute inset-0 z-0 bg-linear-to-br from-amber-50/90 via-emerald-50/50 to-slate-100" />
           <div className="absolute inset-0 z-1 bg-linear-to-r from-[#083904]/15 via-[#083904]/5 to-amber-500/15 pointer-events-none" />
 
-          {/* Central Transparent Identity Logo - Scaled by 160% (+60%) as requested */}
-          <div className="absolute inset-0 z-2 flex items-center justify-center pointer-events-none overflow-hidden">
+          {/* MOBILE ONLY: Unclipped Jornada Jurídica logo + AFYA logo locked on the same arch line */}
+          <div className="sm:hidden absolute inset-0 z-10 flex items-center justify-center pointer-events-none overflow-hidden px-1">
+            <div className="relative w-full aspect-square -translate-y-6">
+              <img 
+                src="https://raw.githubusercontent.com/easybyzcreator/imagens/cec06ab3f042f632d43c9b429d4382d5fc41a5d9/jornada%20brasilia%20fundo%20transp.png" 
+                alt="Jornada Jurídica Brasília" 
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-contain object-center drop-shadow-sm scale-[1.06] transform" 
+              />
+              <img
+                src="https://raw.githubusercontent.com/easybyzcreator/imagens/3cc33bf6f73e3f918e7f3b87ba2af2953f945a55/logo%20afya%20-%20fundo%20transparente.png"
+                alt="Logo AFYA"
+                referrerPolicy="no-referrer"
+                className="absolute top-[8.5%] right-[3.5%] w-[44%] aspect-square object-contain drop-shadow-xs"
+              />
+            </div>
+          </div>
+
+          {/* DESKTOP ONLY: Central Transparent Identity Logo - Scaled by 160% (+60%) as requested */}
+          <div className="hidden sm:flex absolute inset-0 z-2 items-center justify-center pointer-events-none overflow-hidden">
             <img 
               src="https://raw.githubusercontent.com/easybyzcreator/imagens/cec06ab3f042f632d43c9b429d4382d5fc41a5d9/jornada%20brasilia%20fundo%20transp.png" 
               alt="Jornada Jurídica Brasília" 
@@ -173,13 +191,13 @@ function renderSlideContent(
             />
           </div>
 
-          {/* AFYA Logo - 500% larger, positioned close to Jornada Jurídica logo */}
-          <div className="absolute top-[3%] sm:top-[4%] md:top-[5%] right-[6%] sm:right-[12%] md:right-[14%] z-10 pointer-events-none">
+          {/* DESKTOP ONLY: AFYA Logo - 500% larger, positioned close to Jornada Jurídica logo */}
+          <div className="hidden sm:block absolute sm:top-[4%] md:top-[5%] sm:right-[12%] md:right-[14%] z-10 pointer-events-none">
             <img
               src="https://raw.githubusercontent.com/easybyzcreator/imagens/3cc33bf6f73e3f918e7f3b87ba2af2953f945a55/logo%20afya%20-%20fundo%20transparente.png"
               alt="Logo AFYA"
               referrerPolicy="no-referrer"
-              className="w-44 h-44 sm:w-56 sm:h-56 md:w-[280px] md:h-[280px] object-contain drop-shadow-xs"
+              className="sm:w-56 sm:h-56 md:w-[280px] md:h-[280px] object-contain drop-shadow-xs"
             />
           </div>
 
