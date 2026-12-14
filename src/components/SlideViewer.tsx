@@ -173,6 +173,16 @@ function renderSlideContent(
             />
           </div>
 
+          {/* AFYA Logo - 500% larger, positioned close to Jornada Jurídica logo */}
+          <div className="absolute top-[3%] sm:top-[4%] md:top-[5%] right-[6%] sm:right-[12%] md:right-[14%] z-10 pointer-events-none">
+            <img
+              src="https://raw.githubusercontent.com/easybyzcreator/imagens/3cc33bf6f73e3f918e7f3b87ba2af2953f945a55/logo%20afya%20-%20fundo%20transparente.png"
+              alt="Logo AFYA"
+              referrerPolicy="no-referrer"
+              className="w-44 h-44 sm:w-56 sm:h-56 md:w-[280px] md:h-[280px] object-contain drop-shadow-xs"
+            />
+          </div>
+
           {/* Top Tag & Location - Compact so it never overlaps the background artwork */}
           <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 shrink-0">
             <div className="bg-[#083904] text-white font-bold px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-lg sm:rounded-xl shadow-md flex items-center gap-1.5 border border-emerald-600/40">
@@ -274,9 +284,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex justify-between items-center pt-2 border-t border-slate-100 text-[11px] sm:text-xs">
-            <span className="text-slate-400 font-medium">Turma Acadêmica de Direito</span>
-            <span className="text-[#083904] font-semibold">Tour Jurídico Brasília</span>
+          <div className="flex items-center pt-2 border-t border-slate-100 text-[11px] sm:text-xs">
+            <span className="text-slate-400 font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -414,11 +423,8 @@ function renderSlideContent(
             })}
           </div>
 
-          <div className="flex items-center justify-between pt-2 text-[11px] sm:text-xs text-slate-500 border-t border-slate-200">
-            <span>Viagem Pedagógica e Acadêmica - Imersão Prática</span>
-            <div className="flex gap-4">
-              <PatiTourLogo className="h-5 sm:h-6" />
-            </div>
+          <div className="flex items-center pt-2 text-[11px] sm:text-xs text-slate-400 border-t border-slate-200">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -535,9 +541,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-200">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <span className="text-[#083904] font-semibold">Brasília – DF</span>
+          <div className="flex items-center text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-200">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -589,9 +594,8 @@ function renderSlideContent(
             )}
           </div>
 
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <span className="text-[#083904] font-semibold">Brasília – DF</span>
+          <div className="flex items-center text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -691,12 +695,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
-            <span>Roteiro Pedagógico Exclusivo de Direito</span>
-            <div className="flex gap-4 items-center">
-              <UniversoLudicoLogo className="h-5" />
-              <PatiTourLogo className="h-5" />
-            </div>
+          <div className="flex items-center text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -758,9 +758,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
-            <span>Relação Transparente de Serviços</span>
-            <PatiTourLogo className="h-5 sm:h-6" />
+          <div className="flex items-center text-[11px] sm:text-xs text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -951,9 +950,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
-            <span>Tecnologia & Acompanhamento em Tempo Real</span>
-            <span className="text-[#083904] font-semibold">Tour Jurídico Brasília • 2026</span>
+          <div className="flex items-center text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1032,7 +1030,7 @@ function renderSlideContent(
 
               <div className="text-[10px] sm:text-[11px] text-slate-600 space-y-1 leading-relaxed bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-200">
                 <p className="font-medium text-slate-800">
-                  A viagem será realizada em parceria entre PatiTour e Universo Lúdico, com a AFYA. Orientações práticas, finais e dados de embarque serão compartilhados oportunamente com os participantes confirmados.
+                  A viagem será realizada em parceria entre PatiTour e Universo Lúdico, com a NPJ Afya. Orientações práticas, finais e dados de embarque serão compartilhados oportunamente com os participantes confirmados.
                 </p>
                 <div className="pt-1 border-t border-slate-200/80 text-[9px] sm:text-[10px] text-slate-500 space-y-0.5">
                   <p>• A programação poderá sofrer ajustes de horário, ordem de visitas ou logística, de acordo com confirmações institucionais e necessidades do grupo.</p>
@@ -1069,9 +1067,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-xs text-slate-400 pt-1.5 border-t border-slate-100">
-            <span>Adesão oficial da turma acadêmica AFYA</span>
-            <span>Vagas restritas por ordem de confirmação</span>
+          <div className="flex items-center text-[10px] sm:text-xs text-slate-400 pt-1.5 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1158,9 +1155,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-xs text-slate-400 pt-1.5 border-t border-slate-100">
-            <span>Viagem Acadêmica Oficial de Direito</span>
-            <PatiTourLogo className="h-5 sm:h-6" />
+          <div className="flex items-center text-[10px] sm:text-xs text-slate-400 pt-1.5 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1218,8 +1214,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-end text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
-            <PatiTourLogo className="h-4 sm:h-5" />
+          <div className="flex items-center text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );
@@ -1313,9 +1309,8 @@ function renderSlideContent(
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
-            <span>Apresentação Oficial para Reunião</span>
-            <span className="text-[#083904] font-semibold">Jornada Jurídica - 2027</span>
+          <div className="flex items-center text-[10px] sm:text-[11px] text-slate-400 pt-2 border-t border-slate-100">
+            <span className="font-medium">NPJ Jornada Jurídica Brasília</span>
           </div>
         </div>
       );

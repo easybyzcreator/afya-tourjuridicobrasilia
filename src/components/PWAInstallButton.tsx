@@ -23,7 +23,7 @@ export const PWAInstallButton: React.FC = () => {
       <button
         onClick={install}
         className="flex items-center gap-1.5 rounded-full bg-[#f59532] hover:bg-[#e28322] px-3 py-1 text-xs font-bold text-slate-950 shadow-md transition-all cursor-pointer transform hover:scale-105 active:scale-95"
-        title="Instalar Tour juridico Brasília - UNIFIO como aplicativo"
+        title="Instalar NPJ Juridica Brasilia - AFYA - 2027 como aplicativo"
       >
         <Download className="w-3.5 h-3.5" />
         <span>Instalar App</span>
@@ -57,11 +57,11 @@ export const PWAInstallButton: React.FC = () => {
               <div className="flex items-center gap-3 mb-4">
                 <img 
                   src="https://raw.githubusercontent.com/easybyzcreator/imagens/7695f8348fd3705d57b106f8eed779cf16e9fa56/pwa%20-%20jornada%20juridica%20-%20apresentacao.png" 
-                  alt="Tour Jurídico Brasília - AFYA" 
+                  alt="NPJ Juridica Brasilia - AFYA - 2027" 
                   className="w-12 h-12 rounded-2xl border border-[#f59532]/40 shadow-sm"
                 />
                 <div>
-                  <h3 className="text-base font-black text-white">Tour Jurídico Brasília - AFYA</h3>
+                  <h3 className="text-base font-black text-white">NPJ Juridica Brasilia - AFYA - 2027</h3>
                   <p className="text-xs text-slate-400">Instalação no iPhone / iPad</p>
                 </div>
               </div>
@@ -95,7 +95,7 @@ export const PWAInstallButton: React.FC = () => {
       <button
         onClick={() => setShowGeneralGuide(true)}
         className="hidden sm:flex items-center gap-1.5 rounded-full bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer"
-        title="Instalar Tour juridico Brasília - UNIFIO"
+        title="Instalar NPJ Juridica Brasilia - AFYA - 2027"
       >
         <Download className="w-3.5 h-3.5 text-[#f59532]" />
         <span>Instalar App</span>
@@ -114,18 +114,18 @@ export const PWAInstallButton: React.FC = () => {
             <div className="flex items-center gap-3 mb-4">
               <img 
                 src="https://raw.githubusercontent.com/easybyzcreator/imagens/7695f8348fd3705d57b106f8eed779cf16e9fa56/pwa%20-%20jornada%20juridica%20-%20apresentacao.png" 
-                alt="Tour Jurídico Brasília - AFYA" 
+                alt="NPJ Juridica Brasilia - AFYA - 2027" 
                 className="w-12 h-12 rounded-2xl border border-[#f59532]/40 shadow-sm"
               />
               <div>
-                <h3 className="text-base font-black text-white">Tour Jurídico Brasília - AFYA</h3>
+                <h3 className="text-base font-black text-white">NPJ Juridica Brasilia - AFYA - 2027</h3>
                 <p className="text-xs text-slate-400">Instalar Aplicativo</p>
               </div>
             </div>
 
             <div className="space-y-3 text-xs text-slate-300 bg-slate-950 p-4 rounded-2xl border border-slate-800">
               <p>
-                Para instalar o app <strong>Tour Jurídico Brasília - AFYA</strong>:
+                Para instalar o app <strong>NPJ Juridica Brasilia - AFYA - 2027</strong>:
               </p>
               <ul className="list-disc pl-4 space-y-1 text-slate-400">
                 <li>No Chrome ou Edge, clique no ícone de instalar na barra de endereços (ao lado da estrela de favoritos).</li>

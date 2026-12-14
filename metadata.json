@@ -1,6 +1,6 @@
 {
-  "name": "Viagem Acadêmica AFYA - Brasília DF",
-  "description": "Apresentação oficial da Viagem Pedagógica e Acadêmica de Direito para Brasília - DF (AFYA, Universo Lúdico e PatiTour).",
+  "name": "NPJ Juridica Brasilia - AFYA - 2027",
+  "description": "Apresentação oficial do NPJ Jornada Jurídica Brasília - DF (NPJ Afya, Universo Lúdico e PatiTour).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

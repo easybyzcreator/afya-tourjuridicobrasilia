@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Tour juridico Brasília - AFYA",
-  "short_name": "Tour AFYA",
-  "description": "Apresentação e guia interativo do Tour Jurídico em Brasília (DF) para estudantes de Direito da AFYA.",
+  "name": "NPJ Juridica Brasilia - AFYA - 2027",
+  "short_name": "NPJ AFYA 2027",
+  "description": "Apresentação e guia interativo do Tour Jurídico em Brasília (DF) para estudantes de Direito da NPJ Afya.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
